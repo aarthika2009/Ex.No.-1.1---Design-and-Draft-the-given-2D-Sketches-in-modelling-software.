@@ -13,18 +13,32 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 
-1. Open Autodesk Fusion 360, create a new desing. <img width="550" height="866" alt="WhatsApp Image 2026-11-30 at 3 59 24 PM" src="https://github.com/user-attachments/assets/5efed0fe-1a3d-45a6-aed1-91edebee27da" />
+1. Open Autodesk Fusion 360, create a new desing.
+   
+<img width="550" height="866" alt="WhatsApp Image 2026-11-30 at 3 59 24 PM" src="https://github.com/user-attachments/assets/5efed0fe-1a3d-45a6-aed1-91edebee27da" />
+
 2. click create sketch and select the XY plane.
+ 
 3. Use the circular tool with hole diameter of 20mm.
+   
 <img width="401" height="622" alt="WhatsApp Image 2026-11-30 at 3 59 55 PM" src="https://github.com/user-attachments/assets/c7c8cb19-094d-4d63-b550-2aabc09f55fc" />
-4. Draw the lower circular portion .
+
+4. Draw the lower circular portion.
+   
 5. Use the line and Arc tools to create the outer boundary with the hieght of 141mm.
+   
 6. correct the width of the component as 114mm using dimension tool.
+   
 7. Maintain the vertical distance between the top and lower central hole as 115mm.
+   
 8. Draw the lower central hole with a diameter of 10mm and the right side hole with a diameter of 14mm.
+   
 9. Finish the sketch and use create extrude to given the component a thickness of 20mm.
+    
 <img width="437" height="293" alt="WhatsApp Image 2026-11-30 at 4 00 11 PM" src="https://github.com/user-attachments/assets/b8836bd1-75d3-487f-9991-f72884d011ae" />
+
 10. Select the front face and click create sketch and extrude.
+    
 <img width="336" height="430" alt="WhatsApp Image 2026-11-30 at 4 00 35 PM" src="https://github.com/user-attachments/assets/ed680f73-524c-4180-bfca-b6d41c01be22" />
 
 ## SKETCHES
